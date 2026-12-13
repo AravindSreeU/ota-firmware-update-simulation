@@ -1,0 +1,4 @@
+.venv/
+certs/
+installed_firmware_*.bin
+__pycache__/
